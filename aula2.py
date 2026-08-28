@@ -3,3 +3,5 @@ for i in range(val):
 print("*", end="")
 
 print("")
+print("quadrado")
+print("f")
